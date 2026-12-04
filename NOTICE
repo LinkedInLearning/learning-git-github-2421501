@@ -1,9 +1,19 @@
+<<<<<<< HEAD
 Copyright 2025 LinkedIn Corporation
+=======
+Copyright 2021 LinkedIn Corporation
+>>>>>>> e32b1f9 (Initial commit)
 All Rights Reserved.
 
 Licensed under the LinkedIn Learning Exercise File License (the "License").
 See LICENSE in the project root for license information.
 
+<<<<<<< HEAD
+=======
+ATTRIBUTIONS:
+[PLEASE PROVIDE ATTRIBUTIONS OR DELETE THIS AND THE ABOVE LINE “ATTRIBUTIONS”]
+
+>>>>>>> e32b1f9 (Initial commit)
 Please note, this project may automatically load third party code from external 
 repositories (for example, NPM modules, Composer packages, or other dependencies). 
 If so, such third party code may be subject to other license terms than as set 
